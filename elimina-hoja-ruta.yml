@@ -1,0 +1,20 @@
+info:
+  name: elimina-hoja-ruta
+  type: http
+  seq: 1
+
+http:
+  method: PATCH
+  url: "{{base_url}}/hoja-ruta/12"
+  auth: inherit
+
+runtime:
+  variables:
+    - name: base_url
+      value: localhost:3003/api/v1
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
